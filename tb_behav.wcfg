@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="240412552fs"></ZoomStartTime>
+      <ZoomEndTime time="240602953fs"></ZoomEndTime>
+      <Cursor1Time time="240444285fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="410"></NameColumnWidth>
+      <ValueColumnWidth column_width="137"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="117" />
+   <wave_markers>
+      <marker time="236850000" label="" />
+      <marker time="236530000" label="" />
+      <marker time="235942084" label="" />
+      <marker time="230652584" label="" />
+      <marker time="230643584" label="" />
+      <marker time="230630000" label="" />
+      <marker time="15290000" label="" />
+      <marker time="15306234" label="" />
+      <marker time="15324234" label="" />
+      <marker time="15526734" label="" />
+      <marker time="236830000" label="" />
+      <marker time="236970000" label="" />
+      <marker time="236493084" label="" />
+      <marker time="6430000" label="" />
+      <marker time="1447142" label="" />
+      <marker time="236980000" label="" />
+      <marker time="1347142" label="" />
+      <marker time="12115714" label="" />
+      <marker time="12105714" label="" />
+      <marker time="13315714" label="" />
+      <marker time="13187142" label="" />
+   </wave_markers>
+   <wvobject fp_name="/tb/clk_50M" type="logic">
+      <obj_property name="ElementShortName">clk_50M</obj_property>
+      <obj_property name="ObjectShortName">clk_50M</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/clk_11M0592" type="logic">
+      <obj_property name="ElementShortName">clk_11M0592</obj_property>
+      <obj_property name="ObjectShortName">clk_11M0592</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/clock_gen/clk_out1" type="logic">
+      <obj_property name="ElementShortName">clk_out1</obj_property>
+      <obj_property name="ObjectShortName">clk_out1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/clock_btn" type="logic">
+      <obj_property name="ElementShortName">clock_btn</obj_property>
+      <obj_property name="ObjectShortName">clock_btn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/reset_btn" type="logic">
+      <obj_property name="ElementShortName">reset_btn</obj_property>
+      <obj_property name="ObjectShortName">reset_btn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/touch_btn" type="array">
+      <obj_property name="ElementShortName">touch_btn[3:0]</obj_property>
+      <obj_property name="ObjectShortName">touch_btn[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dip_sw" type="array">
+      <obj_property name="ElementShortName">dip_sw[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dip_sw[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/uart_fifo_inst/fifo_mem" type="array">
+      <obj_property name="ElementShortName">fifo_mem[15:0][7:0]</obj_property>
+      <obj_property name="ObjectShortName">fifo_mem[15:0][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/uart_fifo_inst/rd_update" type="logic">
+      <obj_property name="ElementShortName">rd_update</obj_property>
+      <obj_property name="ObjectShortName">rd_update</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/uart_fifo_inst/count" type="array">
+      <obj_property name="ElementShortName">count[5:0]</obj_property>
+      <obj_property name="ObjectShortName">count[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/ext_uart_t/TxD_start" type="logic">
+      <obj_property name="ElementShortName">TxD_start</obj_property>
+      <obj_property name="ObjectShortName">TxD_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/txd" type="logic">
+      <obj_property name="ElementShortName">txd</obj_property>
+      <obj_property name="ObjectShortName">txd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/rxd" type="logic">
+      <obj_property name="ElementShortName">rxd</obj_property>
+      <obj_property name="ObjectShortName">rxd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/ext_uart_t/TxD_data" type="array">
+      <obj_property name="ElementShortName">TxD_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">TxD_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/suspend" type="logic">
+      <obj_property name="ElementShortName">suspend</obj_property>
+      <obj_property name="ObjectShortName">suspend</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_icache/inst_stop" type="logic">
+      <obj_property name="ElementShortName">inst_stop</obj_property>
+      <obj_property name="ObjectShortName">inst_stop</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/is_SerialState" type="logic">
+      <obj_property name="ElementShortName">is_SerialState</obj_property>
+      <obj_property name="ObjectShortName">is_SerialState</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/ex_flag" type="logic">
+      <obj_property name="ElementShortName">ex_flag</obj_property>
+      <obj_property name="ObjectShortName">ex_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/pred_error" type="logic">
+      <obj_property name="ElementShortName">pred_error</obj_property>
+      <obj_property name="ObjectShortName">pred_error</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_icache/inst_sram_addr" type="array">
+      <obj_property name="ElementShortName">inst_sram_addr[19:0]</obj_property>
+      <obj_property name="ObjectShortName">inst_sram_addr[19:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_icache/inst_sram_rdata" type="array">
+      <obj_property name="ElementShortName">inst_sram_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">inst_sram_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_icache/icache_valid" type="logic">
+      <obj_property name="ElementShortName">icache_valid</obj_property>
+      <obj_property name="ObjectShortName">icache_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_icache/hit" type="logic">
+      <obj_property name="ElementShortName">hit</obj_property>
+      <obj_property name="ObjectShortName">hit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_icache/state" type="array">
+      <obj_property name="ElementShortName">state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/pc" type="array">
+      <obj_property name="ElementShortName">pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/din" type="array">
+      <obj_property name="ElementShortName">din[31:0]</obj_property>
+      <obj_property name="ObjectShortName">din[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/valid" type="logic">
+      <obj_property name="ElementShortName">valid</obj_property>
+      <obj_property name="ObjectShortName">valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/if_valid" type="logic">
+      <obj_property name="ElementShortName">if_valid</obj_property>
+      <obj_property name="ObjectShortName">if_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_valid" type="logic">
+      <obj_property name="ElementShortName">id_valid</obj_property>
+      <obj_property name="ObjectShortName">id_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/ex_valid" type="logic">
+      <obj_property name="ElementShortName">ex_valid</obj_property>
+      <obj_property name="ObjectShortName">ex_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/mem_valid" type="logic">
+      <obj_property name="ElementShortName">mem_valid</obj_property>
+      <obj_property name="ObjectShortName">mem_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/wb_valid" type="logic">
+      <obj_property name="ElementShortName">wb_valid</obj_property>
+      <obj_property name="ObjectShortName">wb_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_inst" type="array">
+      <obj_property name="ElementShortName">id_inst[31:0]</obj_property>
+      <obj_property name="ObjectShortName">id_inst[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/if_pc" type="array">
+      <obj_property name="ElementShortName">if_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">if_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_pc" type="array">
+      <obj_property name="ElementShortName">id_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">id_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/ex_pc" type="array">
+      <obj_property name="ElementShortName">ex_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ex_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/mem_pc4" type="array">
+      <obj_property name="ElementShortName">mem_pc4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_pc4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/wb_pc4" type="array">
+      <obj_property name="ElementShortName">wb_pc4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wb_pc4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_RF/we" type="logic">
+      <obj_property name="ElementShortName">we</obj_property>
+      <obj_property name="ObjectShortName">we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_RF/wR" type="array">
+      <obj_property name="ElementShortName">wR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">wR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_RF/wD" type="array">
+      <obj_property name="ElementShortName">wD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_ren" type="array">
+      <obj_property name="ElementShortName">daccess_ren[3:0]</obj_property>
+      <obj_property name="ObjectShortName">daccess_ren[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_addr" type="array">
+      <obj_property name="ElementShortName">daccess_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">daccess_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_valid" type="logic">
+      <obj_property name="ElementShortName">daccess_valid</obj_property>
+      <obj_property name="ObjectShortName">daccess_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_valid_reg" type="logic">
+      <obj_property name="ElementShortName">daccess_valid_reg</obj_property>
+      <obj_property name="ObjectShortName">daccess_valid_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_rdata_r" type="array">
+      <obj_property name="ElementShortName">daccess_rdata_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">daccess_rdata_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_rdata" type="array">
+      <obj_property name="ElementShortName">daccess_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">daccess_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_wen" type="array">
+      <obj_property name="ElementShortName">daccess_wen[3:0]</obj_property>
+      <obj_property name="ObjectShortName">daccess_wen[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_wdata" type="array">
+      <obj_property name="ElementShortName">daccess_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">daccess_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/daccess_wresp" type="logic">
+      <obj_property name="ElementShortName">daccess_wresp</obj_property>
+      <obj_property name="ObjectShortName">daccess_wresp</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/suspend" type="logic">
+      <obj_property name="ElementShortName">suspend</obj_property>
+      <obj_property name="ObjectShortName">suspend</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_wd_sel" type="array">
+      <obj_property name="ElementShortName">id_wd_sel[1:0]</obj_property>
+      <obj_property name="ObjectShortName">id_wd_sel[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/ldst_suspend" type="logic">
+      <obj_property name="ElementShortName">ldst_suspend</obj_property>
+      <obj_property name="ObjectShortName">ldst_suspend</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/load_use" type="logic">
+      <obj_property name="ElementShortName">load_use</obj_property>
+      <obj_property name="ObjectShortName">load_use</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/din" type="array">
+      <obj_property name="ElementShortName">din[31:0]</obj_property>
+      <obj_property name="ObjectShortName">din[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/pred_target" type="array">
+      <obj_property name="ElementShortName">pred_target[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pred_target[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/if_npc_to_pc" type="array">
+      <obj_property name="ElementShortName">if_npc_to_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">if_npc_to_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/if_npc" type="array">
+      <obj_property name="ElementShortName">if_npc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">if_npc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_NPC/npc_op" type="array">
+      <obj_property name="ElementShortName">npc_op[2:0]</obj_property>
+      <obj_property name="ObjectShortName">npc_op[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_NPC/ext_in" type="array">
+      <obj_property name="ElementShortName">ext_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_NPC/ex_pc" type="array">
+      <obj_property name="ElementShortName">ex_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ex_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_NPC/alu_C" type="array">
+      <obj_property name="ElementShortName">alu_C[31:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_C[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_alu_A" type="array">
+      <obj_property name="ElementShortName">id_alu_A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">id_alu_A[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_real_rD1" type="array">
+      <obj_property name="ElementShortName">id_real_rD1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">id_real_rD1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_alua_sel" type="logic">
+      <obj_property name="ElementShortName">id_alua_sel</obj_property>
+      <obj_property name="ObjectShortName">id_alua_sel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_RF/r" type="array">
+      <obj_property name="ElementShortName">r[31:1][31:0]</obj_property>
+      <obj_property name="ObjectShortName">r[31:1][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_rR1" type="array">
+      <obj_property name="ElementShortName">id_rR1[4:0]</obj_property>
+      <obj_property name="ObjectShortName">id_rR1[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/id_rD1" type="array">
+      <obj_property name="ElementShortName">id_rD1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">id_rD1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/fd_rD1" type="array">
+      <obj_property name="ElementShortName">fd_rD1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fd_rD1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/fd_rD1_sel" type="logic">
+      <obj_property name="ElementShortName">fd_rD1_sel</obj_property>
+      <obj_property name="ObjectShortName">fd_rD1_sel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_DF/ex_wd" type="array">
+      <obj_property name="ElementShortName">ex_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ex_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_DF/mem_wd" type="array">
+      <obj_property name="ElementShortName">mem_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_DF/wb_wd" type="array">
+      <obj_property name="ElementShortName">wb_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wb_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_ALU/A" type="array">
+      <obj_property name="ElementShortName">A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_ALU/B" type="array">
+      <obj_property name="ElementShortName">B[31:0]</obj_property>
+      <obj_property name="ObjectShortName">B[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_ALU/C" type="array">
+      <obj_property name="ElementShortName">C[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_ALU/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[4:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_NPC/pc4" type="array">
+      <obj_property name="ElementShortName">pc4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/pred_error" type="logic">
+      <obj_property name="ElementShortName">pred_error</obj_property>
+      <obj_property name="ObjectShortName">pred_error</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_PC/ex_flag" type="logic">
+      <obj_property name="ElementShortName">ex_flag</obj_property>
+      <obj_property name="ObjectShortName">ex_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/ram_addr_i" type="array">
+      <obj_property name="ElementShortName">ram_addr_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ram_addr_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/base_ram_data" type="array">
+      <obj_property name="ElementShortName">base_ram_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">base_ram_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/base_ram_addr" type="array">
+      <obj_property name="ElementShortName">base_ram_addr[19:0]</obj_property>
+      <obj_property name="ObjectShortName">base_ram_addr[19:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/base_ram_be_n" type="array">
+      <obj_property name="ElementShortName">base_ram_be_n[3:0]</obj_property>
+      <obj_property name="ObjectShortName">base_ram_be_n[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/base_ram_ce_n" type="logic">
+      <obj_property name="ElementShortName">base_ram_ce_n</obj_property>
+      <obj_property name="ObjectShortName">base_ram_ce_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/base_ram_oe_n" type="logic">
+      <obj_property name="ElementShortName">base_ram_oe_n</obj_property>
+      <obj_property name="ObjectShortName">base_ram_oe_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/base_ram_we_n" type="logic">
+      <obj_property name="ElementShortName">base_ram_we_n</obj_property>
+      <obj_property name="ObjectShortName">base_ram_we_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/send_ldst_req" type="logic">
+      <obj_property name="ElementShortName">send_ldst_req</obj_property>
+      <obj_property name="ObjectShortName">send_ldst_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/da_wen" type="array">
+      <obj_property name="ElementShortName">da_wen[3:0]</obj_property>
+      <obj_property name="ObjectShortName">da_wen[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/da_wdata" type="array">
+      <obj_property name="ElementShortName">da_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">da_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/da_addr" type="array">
+      <obj_property name="ElementShortName">da_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">da_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/da_ren" type="array">
+      <obj_property name="ElementShortName">da_ren[3:0]</obj_property>
+      <obj_property name="ObjectShortName">da_ren[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/da_valid" type="logic">
+      <obj_property name="ElementShortName">da_valid</obj_property>
+      <obj_property name="ObjectShortName">da_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/da_wresp" type="logic">
+      <obj_property name="ElementShortName">da_wresp</obj_property>
+      <obj_property name="ObjectShortName">da_wresp</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/mem_ram_addr" type="array">
+      <obj_property name="ElementShortName">mem_ram_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_ram_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/mem_alu_C" type="array">
+      <obj_property name="ElementShortName">mem_alu_C[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_alu_C[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_MEM_REQ/mem_wd_sel" type="array">
+      <obj_property name="ElementShortName">mem_wd_sel[1:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wd_sel[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/u_myCPU/u_RAM_EXT/din" type="array">
+      <obj_property name="ElementShortName">din[31:0]</obj_property>
+      <obj_property name="ObjectShortName">din[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/is_ext_ram" type="logic">
+      <obj_property name="ElementShortName">is_ext_ram</obj_property>
+      <obj_property name="ObjectShortName">is_ext_ram</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/is_base_ram" type="logic">
+      <obj_property name="ElementShortName">is_base_ram</obj_property>
+      <obj_property name="ObjectShortName">is_base_ram</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext_ram_data" type="array">
+      <obj_property name="ElementShortName">ext_ram_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_ram_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext_ram_addr" type="array">
+      <obj_property name="ElementShortName">ext_ram_addr[19:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_ram_addr[19:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext_ram_be_n" type="array">
+      <obj_property name="ElementShortName">ext_ram_be_n[3:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_ram_be_n[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/sram_uart_ctrl_1/ram_ce_i" type="logic">
+      <obj_property name="ElementShortName">ram_ce_i</obj_property>
+      <obj_property name="ObjectShortName">ram_ce_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext_ram_ce_n" type="logic">
+      <obj_property name="ElementShortName">ext_ram_ce_n</obj_property>
+      <obj_property name="ObjectShortName">ext_ram_ce_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext_ram_oe_n" type="logic">
+      <obj_property name="ElementShortName">ext_ram_oe_n</obj_property>
+      <obj_property name="ObjectShortName">ext_ram_oe_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext_ram_we_n" type="logic">
+      <obj_property name="ElementShortName">ext_ram_we_n</obj_property>
+      <obj_property name="ObjectShortName">ext_ram_we_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext1/Address" type="array">
+      <obj_property name="ElementShortName">Address[19:0]</obj_property>
+      <obj_property name="ObjectShortName">Address[19:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext1/OE_n" type="logic">
+      <obj_property name="ElementShortName">OE_n</obj_property>
+      <obj_property name="ObjectShortName">OE_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext1/CE_n" type="logic">
+      <obj_property name="ElementShortName">CE_n</obj_property>
+      <obj_property name="ObjectShortName">CE_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext1/WE_n" type="logic">
+      <obj_property name="ElementShortName">WE_n</obj_property>
+      <obj_property name="ObjectShortName">WE_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext1/LB_n" type="logic">
+      <obj_property name="ElementShortName">LB_n</obj_property>
+      <obj_property name="ObjectShortName">LB_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext1/UB_n" type="logic">
+      <obj_property name="ElementShortName">UB_n</obj_property>
+      <obj_property name="ObjectShortName">UB_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/ext1/DataIO" type="array">
+      <obj_property name="ElementShortName">DataIO[15:0]</obj_property>
+      <obj_property name="ObjectShortName">DataIO[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/BASE_RAM_INIT_FILE" type="array">
+      <obj_property name="ElementShortName">BASE_RAM_INIT_FILE[263:0]</obj_property>
+      <obj_property name="ObjectShortName">BASE_RAM_INIT_FILE[263:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/EXT_RAM_INIT_FILE" type="array">
+      <obj_property name="ElementShortName">EXT_RAM_INIT_FILE[263:0]</obj_property>
+      <obj_property name="ObjectShortName">EXT_RAM_INIT_FILE[263:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/FLASH_INIT_FILE" type="array">
+      <obj_property name="ElementShortName">FLASH_INIT_FILE[119:0]</obj_property>
+      <obj_property name="ObjectShortName">FLASH_INIT_FILE[119:0]</obj_property>
+   </wvobject>
+</wave_config>
